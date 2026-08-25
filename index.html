@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="九九の読み上げに合わせて、色の糸が模様を描く学習アプリです。">
+  <title>九九の糸かけ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app-shell" id="app">
+  <header class="title-row">
+    <div><p class="eyebrow">かずと かたちを たのしもう</p><h1>九九の いとかけ</h1></div>
+    <div class="header-tools">
+      <div class="speed-control" role="group" aria-label="読み上げの速さ">
+        <span class="voice-label"><b>AIおんせい</b> よむ はやさ</span>
+        <div id="speedButtons"></div>
+      </div>
+      <div class="status-pill"><span id="danNumber">2</span>のだん</div>
+    </div>
+  </header>
+  <nav class="dan-buttons" id="danButtons" aria-label="段を選ぶ"></nav>
+  <section class="learning-stage">
+    <div class="mandala-panel"><svg id="mandala" viewBox="0 0 100 100" role="img" aria-label="九九の糸かけ"></svg></div>
+    <div class="lesson-panel">
+      <div class="lesson-heading">
+        <div><p>いまの もんだい</p><h2 id="problem">2のだん</h2></div>
+        <div class="counter"><span id="stepNumber">0</span><small>/ 10</small></div>
+      </div>
+      <ol class="kuku-list" id="kukuList"></ol>
+      <div class="controls">
+        <button class="play-button" id="playButton"><span aria-hidden="true">▶</span><span id="playLabel">はじめる</span></button>
+        <button class="reset-button" id="resetButton">もどす</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
